@@ -4,7 +4,7 @@
 ![Rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/Luis-00004/honest-excuse-20261215/rank.svg)
 ![Reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/Luis-00004/honest-excuse-20261215/reward.svg)
 
-Entry for [The Honest Excuse](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268) on make.fun.
+Entry for [The Honest Excuse](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268) on make.fun.
 
 ## The line
 
